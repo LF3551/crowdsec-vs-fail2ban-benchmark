@@ -1,0 +1,4 @@
+filenames:
+  - /logs/auth.log
+labels:
+  type: syslog

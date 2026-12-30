@@ -1,0 +1,12 @@
+# Everything not listed here is the upstream default from jail.conf:
+# bantime = 10m, findtime = 10m, maxretry = 5, filter sshd in mode "normal".
+[DEFAULT]
+# Record the decision without touching a firewall: the benchmark measures
+# when the ban is decided, not how the kernel drops packets.
+banaction = dummy
+banaction_allports = dummy
+
+[sshd]
+enabled = true
+backend = pyinotify
+logpath = /logs/auth.log
